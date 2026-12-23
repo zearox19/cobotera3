@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://cobotera.de/">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Cobotera GmbH","url":"https://cobotera.de/","email":"info@cobotera.de","address":{"@type":"PostalAddress","addressLocality":"Berlin","addressCountry":"DE"}}</script>
   <link rel="stylesheet" href="css/cobotera-v3.css">
+<link rel="stylesheet" href="css/robotikbereiche.css">
 </head>
 <body>
 
@@ -132,18 +133,21 @@
         </p>
       </div>
 
-      <nav id="portfolio" aria-label="Roboter vergleichen" style="scroll-margin-top:110px;display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem 1.4rem;max-width:940px;margin:0 auto 2rem;color:#52e2d7;line-height:1.6">
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="reinigungsroboter.html">Reinigungsroboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="transportroboter.html">Transportroboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="serviceroboter.html">Serviceroboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="cobots.html">Cobots</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="roboterhunde.html">Roboterhunde</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="humanoide-roboter.html">Humanoide Roboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="outdoor-roboter.html">Outdoor-Roboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="roboterhaende.html">Roboterhände</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="bildungsroboter.html">Bildungsroboter</a>
-        <a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="promotionroboter.html">Promotionroboter</a>
-      </nav>
+      <details id="portfolio" class="portfolio-list">
+        <summary>Robotikbereiche im Überblick</summary>
+        <nav aria-label="Robotikbereiche">
+          <a href="reinigungsroboter.html">Reinigungsroboter</a>
+          <a href="transportroboter.html">Transportroboter</a>
+          <a href="serviceroboter.html">Serviceroboter</a>
+          <a href="cobots.html">Cobots</a>
+          <a href="roboterhunde.html">Roboterhunde</a>
+          <a href="humanoide-roboter.html">Humanoide Roboter</a>
+          <a href="outdoor-roboter.html">Outdoor-Roboter</a>
+          <a href="roboterhaende.html">Roboterhände</a>
+          <a href="bildungsroboter.html">Bildungsroboter</a>
+          <a href="promotionroboter.html">Promotionroboter</a>
+        </nav>
+      </details>
       <div class="robotics-solutions" id="robotikloesungen">
         <div class="robotics-category-grid" id="robotics-category-grid" aria-label="Robotiklösungen auswählen"></div>
 
@@ -503,5 +507,11 @@
 
 <script src="data/robot-products.js"></script>
 <script src="js/cobotera-v3.js"></script>
+<script>
+function showPortfolio(){if(location.hash==='#portfolio')document.getElementById('portfolio').open=true}
+window.addEventListener('hashchange',showPortfolio);
+document.querySelector('a[href="#portfolio"]').addEventListener('click',()=>document.getElementById('portfolio').open=true);
+showPortfolio();
+</script>
 </body>
 </html>
