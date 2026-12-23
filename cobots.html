@@ -4,15 +4,61 @@
 <title>Cobots und Roboterarme für die Industrie | Cobotera</title>
 <meta name="description" content="Cobots und Roboterarme für die Industrie. Modelle vergleichen und mit Cobotera aus Berlin den Einsatz vor Ort planen.">
 <link rel="canonical" href="https://cobotera.de/cobots.html">
-<style>
-body{margin:auto;max-width:1080px;padding:4vw 6vw;background:#071321;color:#f5fbff;font:17px/1.6 system-ui}a{color:#52e2d7}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap;padding:16px 0;border-block:1px solid #284353}header a:first-child{color:white;letter-spacing:.13em;text-decoration:none;font-weight:800}span{color:#52e2d7}h1{font-size:clamp(34px,6vw,72px);line-height:1.06;letter-spacing:-.04em;max-width:22ch;margin:1em 0;hyphens:auto}h2{line-height:1.2}p{max-width:74ch;color:#c6d6e5}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:22px;margin:40px 0}article{background:#102334;border-radius:16px;padding:18px}article p{font-size:16px}img{width:100%;height:220px;object-fit:contain;background:white;border-radius:10px}.cta{display:inline-block;background:#52e2d7;color:#071321;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:24px;margin:8px 0 42px}
-</style></head>
-<body><header><a href="/">CO<span>BOT</span>ERA</a><a href="/#beratung-form">Beratung anfragen</a></header>
-<main><h1>Cobots und Roboterarme für die Industrie</h1><h2>Wie viel Gewicht bewegt der Roboterarm?</h2><p>Beim Beladen einer Maschine zählen Werkstück, Greifer und Adapter zur bewegten Last. Wiegt ein Bauteil vier Kilogramm und der Greifer zwei, scheidet ein Arm mit fünf Kilogramm Nutzlast bereits aus.</p>
-<section aria-label="Modellvergleich"><article><img src="assets/robots/cobots/dobot-nova-5.webp" alt="DOBOT Nova 5"><h3>DOBOT Nova 5</h3><p>Für leichte Bauteile und Werkzeuge mit zusammen bis zu fünf Kilogramm.</p></article>
-<article><img src="assets/robots/cobots/dobot-cr5a.webp" alt="DOBOT CR5A"><h3>DOBOT CR5A</h3><p>Ein kollaborativer Arm für wiederkehrende Handgriffe, etwa zum Umsetzen von Bauteilen zwischen zwei Stationen.</p></article>
-<article><img src="assets/robots/cobots/dobot-cr10a.webp" alt="DOBOT CR10A"><h3>DOBOT CR10A</h3><p>Mit zehn Kilogramm Nutzlast und 1.300 Millimetern Reichweite kommt er auch für weiter auseinanderliegende Stationen infrage.</p></article></section>
-<a href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
-<h2>Welche Position ist am schwersten erreichbar?</h2><p>Markieren Sie den tiefsten Griff in der Kiste und den entferntesten Ablagepunkt. Im Versuch prüfen wir, ob der Arm beide Positionen im gewünschten Winkel erreicht und wie lange der gesamte Zyklus inklusive Greifen und Ablegen dauert.</p><h2>Ihr Projekt mit Cobotera</h2><p>Beschreiben Sie das Werkstück, sein Gewicht und die gewünschte Stückzahl pro Stunde. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
-<a class="cta" href="/#beratung-form">Beratung anfragen →</a></main>
-<footer><nav><a href="roboterhaende.html">Roboterhände</a> · <a href="transportroboter.html">Transportroboter</a></nav><div><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div></footer></body></html>
+<link rel="stylesheet" href="css/cobotera-v3.css">
+<link rel="stylesheet" href="css/robotikbereiche.css">
+</head>
+<body>
+
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<header class="site-header" id="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="/#home" aria-label="Cobotera Startseite">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <span class="brand-lockup">
+        <span class="brand-name">CO<span>BOT</span>ERA <em>GMBH</em></span>
+        <small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="/#robotikloesungen">Robotiklösungen</a>
+      <a href="/#branchen">Branchen</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#cobotera">Über uns</a>
+    </nav>
+
+    <a class="nav-cta" href="/#beratung-form">Beratung anfragen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Menü öffnen">☰</button>
+  </div>
+</header>
+
+<main class="section guide"><div class="section-inner"><a href="/#portfolio" class="section-kicker">← Robotiklösungen</a>
+<h1>Cobots und Roboterarme für die Industrie</h1><h2>Wie viel Gewicht bewegt der Roboterarm?</h2><p>Beim Beladen einer Maschine zählen Werkstück, Greifer und Adapter zur bewegten Last. Wiegt ein Bauteil vier Kilogramm und der Greifer zwei, scheidet ein Arm mit fünf Kilogramm Nutzlast bereits aus.</p>
+<section class="guide-models" aria-label="Modellvergleich"><article><div class="robot-model-image"><img src="assets/robots/cobots/dobot-nova-5.webp" alt="DOBOT Nova 5"></div><h3>DOBOT Nova 5</h3><p>Für leichte Bauteile und Werkzeuge mit zusammen bis zu fünf Kilogramm.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/cobots/dobot-cr5a.webp" alt="DOBOT CR5A"></div><h3>DOBOT CR5A</h3><p>Ein kollaborativer Arm für wiederkehrende Handgriffe, etwa zum Umsetzen von Bauteilen zwischen zwei Stationen.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/cobots/dobot-cr10a.webp" alt="DOBOT CR10A"></div><h3>DOBOT CR10A</h3><p>Mit zehn Kilogramm Nutzlast und 1.300 Millimetern Reichweite kommt er auch für weiter auseinanderliegende Stationen infrage.</p></article></section>
+<a class="guide-link" href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
+<div class="guide-copy"><h2>Welche Position ist am schwersten erreichbar?</h2><p>Markieren Sie den tiefsten Griff in der Kiste und den entferntesten Ablagepunkt. Im Versuch prüfen wir, ob der Arm beide Positionen im gewünschten Winkel erreicht und wie lange der gesamte Zyklus inklusive Greifen und Ablegen dauert.</p></div><div class="guide-copy"><h2>Ihr Projekt mit Cobotera</h2><p>Beschreiben Sie das Werkstück, sein Gewicht und die gewünschte Stückzahl pro Stunde. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
+<a class="nav-cta" href="/#beratung-form">Beratung anfragen →</a></div>
+<nav class="related" aria-label="Weitere Robotiklösungen"><a href="roboterhaende.html">Roboterhände</a> <a href="transportroboter.html">Transportroboter</a></nav></div></main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-lockup">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <div><strong>CO<span>BOT</span>ERA GMBH</strong><small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small></div>
+    </div>
+    <div class="footer-meta">
+      <span>BERLIN · DEUTSCHLANDWEIT TÄTIG</span>
+      <a href="mailto:info@cobotera.de">INFO@COBOTERA.DE</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>© 2026 COBOTERA GMBH</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/cobotera-v3.js"></script>
+</body>
+</html>
