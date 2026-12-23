@@ -4,15 +4,61 @@
 <title>Transportroboter für Lager und Produktion | Cobotera</title>
 <meta name="description" content="Transportroboter für Lager und Produktion. Modelle vergleichen und mit Cobotera aus Berlin den Einsatz vor Ort planen.">
 <link rel="canonical" href="https://cobotera.de/transportroboter.html">
-<style>
-body{margin:auto;max-width:1080px;padding:4vw 6vw;background:#071321;color:#f5fbff;font:17px/1.6 system-ui}a{color:#52e2d7}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap;padding:16px 0;border-block:1px solid #284353}header a:first-child{color:white;letter-spacing:.13em;text-decoration:none;font-weight:800}span{color:#52e2d7}h1{font-size:clamp(34px,6vw,72px);line-height:1.06;letter-spacing:-.04em;max-width:22ch;margin:1em 0;hyphens:auto}h2{line-height:1.2}p{max-width:74ch;color:#c6d6e5}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:22px;margin:40px 0}article{background:#102334;border-radius:16px;padding:18px}article p{font-size:16px}img{width:100%;height:220px;object-fit:contain;background:white;border-radius:10px}.cta{display:inline-block;background:#52e2d7;color:#071321;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:24px;margin:8px 0 42px}
-</style></head>
-<body><header><a href="/">CO<span>BOT</span>ERA</a><a href="/#beratung-form">Beratung anfragen</a></header>
-<main><h1>Transportroboter für Lager und Produktion</h1><h2>Was bewegt sich zwischen Abholung und Übergabe?</h2><p>Für Kisten auf festen Routen kann ein mobiler Roboter mit Regalaufbau ausreichen. Soll er beladene Paletten selbst aufnehmen, müssen auch Palettentyp, Unterfahrhöhe und die Ausrichtung am Stellplatz passen.</p>
-<section aria-label="Modellvergleich"><article><img src="assets/robots/transport/pudu-t300.webp" alt="PUDU T300"><h3>PUDU T300</h3><p>Wendige Transportplattform für mittlere Lasten in Produktion und Lager. Unterschiedliche Aufbauten ermöglichen die Nutzung als offener Transporter, mit Regalen oder für weitere kundenspezifische Übergaben.</p></article>
-<article><img src="assets/robots/transport/pudu-mp2000.webp" alt="PUDU MP2000"><h3>PUDU MP2000</h3><p>Autonomer Hubwagen für Palettentransporte in Lager und Produktion. Zwei Gabelvarianten decken unterschiedliche Ladungsträger ab und ermöglichen Materialfluss in schmalen Arbeitsgängen.</p></article>
-<article><img src="assets/robots/transport/autoxing-ft1500.webp" alt="AutoXing FT1500"><h3>AutoXing FT1500</h3><p>Autonomer Niederhubwagen für wiederkehrende Palettentransporte zwischen Lager, Produktion und Übergabestationen.</p></article></section>
-<a href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
-<h2>Wie viele Transportroboter braucht Ihr Lager?</h2><p>Für eine erste Abschätzung zählen wir die Fahrten in der stärksten Stunde. Bei 30 Aufträgen pro Stunde und vier Minuten je kompletter Fahrt entstehen 120 Minuten Arbeit. Zwei Fahrzeuge wären damit bereits voll ausgelastet. Wartezeiten an Toren, Ladepausen und blockierte Übergabeplätze erhöhen den Bedarf.</p><h2>Ihr Projekt mit Cobotera</h2><p>Beschreiben Sie Start und Ziel, das maximale Gewicht und die Fahrten pro Stunde. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
-<a class="cta" href="/#beratung-form">Beratung anfragen →</a></main>
-<footer><nav><a href="reinigungsroboter.html">Reinigungsroboter</a> · <a href="serviceroboter.html">Serviceroboter</a></nav><div><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div></footer></body></html>
+<link rel="stylesheet" href="css/cobotera-v3.css">
+<link rel="stylesheet" href="css/robotikbereiche.css">
+</head>
+<body>
+
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<header class="site-header" id="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="/#home" aria-label="Cobotera Startseite">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <span class="brand-lockup">
+        <span class="brand-name">CO<span>BOT</span>ERA <em>GMBH</em></span>
+        <small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="/#robotikloesungen">Robotiklösungen</a>
+      <a href="/#branchen">Branchen</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#cobotera">Über uns</a>
+    </nav>
+
+    <a class="nav-cta" href="/#beratung-form">Beratung anfragen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Menü öffnen">☰</button>
+  </div>
+</header>
+
+<main class="section guide"><div class="section-inner"><a href="/#portfolio" class="section-kicker">← Robotiklösungen</a>
+<h1>Transportroboter für Lager und Produktion</h1><h2>Was bewegt sich zwischen Abholung und Übergabe?</h2><p>Für Kisten auf festen Routen kann ein mobiler Roboter mit Regalaufbau ausreichen. Soll er beladene Paletten selbst aufnehmen, müssen auch Palettentyp, Unterfahrhöhe und die Ausrichtung am Stellplatz passen.</p>
+<section class="guide-models" aria-label="Modellvergleich"><article><div class="robot-model-image"><img src="assets/robots/transport/pudu-t300.webp" alt="PUDU T300"></div><h3>PUDU T300</h3><p>Wendige Transportplattform für mittlere Lasten in Produktion und Lager. Unterschiedliche Aufbauten ermöglichen die Nutzung als offener Transporter, mit Regalen oder für weitere kundenspezifische Übergaben.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/transport/pudu-mp2000.webp" alt="PUDU MP2000"></div><h3>PUDU MP2000</h3><p>Autonomer Hubwagen für Palettentransporte in Lager und Produktion. Zwei Gabelvarianten decken unterschiedliche Ladungsträger ab und ermöglichen Materialfluss in schmalen Arbeitsgängen.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/transport/autoxing-ft1500.webp" alt="AutoXing FT1500"></div><h3>AutoXing FT1500</h3><p>Autonomer Niederhubwagen für wiederkehrende Palettentransporte zwischen Lager, Produktion und Übergabestationen.</p></article></section>
+<a class="guide-link" href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
+<div class="guide-copy"><h2>Wie viele Transportroboter braucht Ihr Lager?</h2><p>Für eine erste Abschätzung zählen wir die Fahrten in der stärksten Stunde. Bei 30 Aufträgen pro Stunde und vier Minuten je kompletter Fahrt entstehen 120 Minuten Arbeit. Zwei Fahrzeuge wären damit bereits voll ausgelastet. Wartezeiten an Toren, Ladepausen und blockierte Übergabeplätze erhöhen den Bedarf.</p></div><div class="guide-copy"><h2>Ihr Projekt mit Cobotera</h2><p>Beschreiben Sie Start und Ziel, das maximale Gewicht und die Fahrten pro Stunde. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
+<a class="nav-cta" href="/#beratung-form">Beratung anfragen →</a></div>
+<nav class="related" aria-label="Weitere Robotiklösungen"><a href="reinigungsroboter.html">Reinigungsroboter</a> <a href="serviceroboter.html">Serviceroboter</a></nav></div></main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-lockup">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <div><strong>CO<span>BOT</span>ERA GMBH</strong><small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small></div>
+    </div>
+    <div class="footer-meta">
+      <span>BERLIN · DEUTSCHLANDWEIT TÄTIG</span>
+      <a href="mailto:info@cobotera.de">INFO@COBOTERA.DE</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>© 2026 COBOTERA GMBH</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/cobotera-v3.js"></script>
+</body>
+</html>
