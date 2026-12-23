@@ -4,15 +4,61 @@
 <title>Promotionroboter für Messen und Events | Cobotera</title>
 <meta name="description" content="Promotionroboter für Messen und Events. Modelle vergleichen und mit Cobotera aus Berlin den Einsatz vor Ort planen.">
 <link rel="canonical" href="https://cobotera.de/promotionroboter.html">
-<style>
-body{margin:auto;max-width:1080px;padding:4vw 6vw;background:#071321;color:#f5fbff;font:17px/1.6 system-ui}a{color:#52e2d7}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap;padding:16px 0;border-block:1px solid #284353}header a:first-child{color:white;letter-spacing:.13em;text-decoration:none;font-weight:800}span{color:#52e2d7}h1{font-size:clamp(34px,6vw,72px);line-height:1.06;letter-spacing:-.04em;max-width:22ch;margin:1em 0;hyphens:auto}h2{line-height:1.2}p{max-width:74ch;color:#c6d6e5}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:22px;margin:40px 0}article{background:#102334;border-radius:16px;padding:18px}article p{font-size:16px}img{width:100%;height:220px;object-fit:contain;background:white;border-radius:10px}.cta{display:inline-block;background:#52e2d7;color:#071321;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:24px;margin:8px 0 42px}
-</style></head>
-<body><header><a href="/">CO<span>BOT</span>ERA</a><a href="/#beratung-form">Beratung anfragen</a></header>
-<main><h1>Promotionroboter für Messen und Events</h1><h2>Was soll nach dem ersten Kontakt passieren?</h2><p>Auf einer Messe kann der Roboter Besucher zur passenden Produktvorführung führen. Im Handel kann er eine Probe präsentieren und erklären, wo das Produkt steht. Eine klar definierte Aufgabe hilft bei der Wahl zwischen Display, Sprachausgabe und Transportablage.</p>
-<section aria-label="Modellvergleich"><article><img src="assets/robots/marketing/luckibot-plus.webp" alt="LuckiBot Plus"><h3>LuckiBot Plus</h3><p>Für die Orientierung auf größeren Flächen mit Display und Sprachdialog.</p></article>
-<article><img src="assets/robots/marketing/pudu-kettybot-pro.webp" alt="PUDU KettyBot Pro"><h3>PUDU KettyBot Pro</h3><p>Verbindet ein Hochformatdisplay für Kampagnen mit Ablagen für Produkte oder Proben.</p></article>
-<article><img src="assets/robots/marketing/dobot-lumo-l1.webp" alt="DOBOT LUMO L1"><h3>DOBOT LUMO L1</h3><p>Ein humanoider Roboter für moderierte Präsentationen mit Gestik und Sprache.</p></article></section>
-<a href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
-<h2>Wie messen Sie den Erfolg am Stand?</h2><p>Vergleichen Sie zwei ähnlich stark besuchte Zeiträume mit und ohne Roboter. Zählen Sie, wie viele Besucher eine Vorführung beginnen und wie viele anschließend mit dem Vertrieb sprechen. Prüfen Sie auch, ob die Route bei hohem Andrang frei bleibt.</p><h2>Ihr Projekt mit Cobotera</h2><p>Nennen Sie uns Veranstaltungsort, Termin, Standgröße und die gewünschte Aktion. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
-<a class="cta" href="/#beratung-form">Beratung anfragen →</a></main>
-<footer><nav><a href="serviceroboter.html">Serviceroboter</a> · <a href="humanoide-roboter.html">Humanoide Roboter</a></nav><div><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div></footer></body></html>
+<link rel="stylesheet" href="css/cobotera-v3.css">
+<link rel="stylesheet" href="css/robotikbereiche.css">
+</head>
+<body>
+
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<header class="site-header" id="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="/#home" aria-label="Cobotera Startseite">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <span class="brand-lockup">
+        <span class="brand-name">CO<span>BOT</span>ERA <em>GMBH</em></span>
+        <small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="/#robotikloesungen">Robotiklösungen</a>
+      <a href="/#branchen">Branchen</a>
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#cobotera">Über uns</a>
+    </nav>
+
+    <a class="nav-cta" href="/#beratung-form">Beratung anfragen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Menü öffnen">☰</button>
+  </div>
+</header>
+
+<main class="section guide"><div class="section-inner"><a href="/#portfolio" class="section-kicker">← Robotiklösungen</a>
+<h1>Promotionroboter für Messen und Events</h1><h2>Was soll nach dem ersten Kontakt passieren?</h2><p>Auf einer Messe kann der Roboter Besucher zur passenden Produktvorführung führen. Im Handel kann er eine Probe präsentieren und erklären, wo das Produkt steht. Eine klar definierte Aufgabe hilft bei der Wahl zwischen Display, Sprachausgabe und Transportablage.</p>
+<section class="guide-models" aria-label="Modellvergleich"><article><div class="robot-model-image"><img src="assets/robots/marketing/luckibot-plus.webp" alt="LuckiBot Plus"></div><h3>LuckiBot Plus</h3><p>Für die Orientierung auf größeren Flächen mit Display und Sprachdialog.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/marketing/pudu-kettybot-pro.webp" alt="PUDU KettyBot Pro"></div><h3>PUDU KettyBot Pro</h3><p>Verbindet ein Hochformatdisplay für Kampagnen mit Ablagen für Produkte oder Proben.</p></article>
+<article><div class="robot-model-image"><img src="assets/robots/marketing/dobot-lumo-l1.webp" alt="DOBOT LUMO L1"></div><h3>DOBOT LUMO L1</h3><p>Ein humanoider Roboter für moderierte Präsentationen mit Gestik und Sprache.</p></article></section>
+<a class="guide-link" href="/#robotikloesungen">Alle Modelle im Katalog ansehen →</a>
+<div class="guide-copy"><h2>Wie messen Sie den Erfolg am Stand?</h2><p>Vergleichen Sie zwei ähnlich stark besuchte Zeiträume mit und ohne Roboter. Zählen Sie, wie viele Besucher eine Vorführung beginnen und wie viele anschließend mit dem Vertrieb sprechen. Prüfen Sie auch, ob die Route bei hohem Andrang frei bleibt.</p></div><div class="guide-copy"><h2>Ihr Projekt mit Cobotera</h2><p>Nennen Sie uns Veranstaltungsort, Termin, Standgröße und die gewünschte Aktion. Unser Team aus Berlin berät Sie deutschlandweit bei der Auswahl und begleitet den Test vor Ort.</p>
+<a class="nav-cta" href="/#beratung-form">Beratung anfragen →</a></div>
+<nav class="related" aria-label="Weitere Robotiklösungen"><a href="serviceroboter.html">Serviceroboter</a> <a href="humanoide-roboter.html">Humanoide Roboter</a></nav></div></main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-lockup">
+      <img src="assets/images/logo-3d-cropped.png" alt="">
+      <div><strong>CO<span>BOT</span>ERA GMBH</strong><small>AUTOMATISIERUNG. PARTNERSCHAFT. ZUKUNFT.</small></div>
+    </div>
+    <div class="footer-meta">
+      <span>BERLIN · DEUTSCHLANDWEIT TÄTIG</span>
+      <a href="mailto:info@cobotera.de">INFO@COBOTERA.DE</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>© 2026 COBOTERA GMBH</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/cobotera-v3.js"></script>
+</body>
+</html>
